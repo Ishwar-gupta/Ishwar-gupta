@@ -8,7 +8,7 @@
 
 
 # 💫 About Me:
-📚 I'm currently learning FastAPI development and DSA<br>🔭 I'm a BSc.CSIT Student at Nepathya College<br>📚 Currently living in Manigram, Rupandehi, Nepal<br>👀 Passionate about AI/ML ,Core Programming, Data Science, and Web Development.<br>🌱 Completed Python & NumPy, Pandas,Matplotlib and Seaborn<br>💻 Knowledge of HTML5, CSS, C/C++, Python, NumPy, Pandas, Vercel, Arduino IDE, JavaScript.<br>💬 Strong communication skills; enjoy explaining concepts to others.<br>💞️ Open to collaborating on small projects or innovative tech ideas.<br>⚡ Fun fact: Always hungry for new opportunities & challenges.
+📚 I'm currently learning Generative AI and Machine Learning.<br>🔭 I'm a BSc.CSIT Student at Nepathya College<br>📚 Currently living in Manigram, Rupandehi, Nepal<br>👀 Passionate about AI/ML ,Core Programming, Data Science, and Web Development.<br>🌱 Completed Python & NumPy, Pandas,Matplotlib and Seaborn<br>💻 Knowledge of HTML5, CSS, C/C++, Python, NumPy, Pandas, Vercel, Arduino IDE, JavaScript.<br>💬 Strong communication skills; enjoy explaining concepts to others.<br>💞️ Open to collaborating on small projects or innovative tech ideas.<br>⚡ Fun fact: Always hungry for new opportunities & challenges.
 
 
 ## 🌐 Socials:
